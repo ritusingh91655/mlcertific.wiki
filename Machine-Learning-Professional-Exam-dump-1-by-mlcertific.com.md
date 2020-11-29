@@ -1,4 +1,4 @@
-# Machine Learning Professional Exam dump 1 by mlcertific.com
+# [mlcertific.com](mlcertific.com)
 
 
 Q1. One scenario where we are predicting the stock price , which algorithm will you apply.
